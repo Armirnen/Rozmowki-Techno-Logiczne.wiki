@@ -1,4 +1,4 @@
-# Obrazek
+![](https://github.com/Armirnen/Technologiczni/blob/master/TL.png)
 
 Witajcie na stronie Technologicznych. Jesteśmy grupą znajomych, którzy postanowili podzielić się z szerszą publicznością swoimi spostrzeżeniami na tematy szeroko pojętej technologii.
 
